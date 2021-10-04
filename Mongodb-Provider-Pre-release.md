@@ -30,4 +30,19 @@ github_changelog_generator -u mongodb -p terraform-provider-mongodbatlas
 [Full Changelog](https://github.com/mongodb/terraform-provider-mongodbatlas/compare/v1.0.1...v1.0.2-pre.1)
 ```
 
-- Commit, push and create the pull request, and wait for the approval
+- Commit, push and create the pull request, and wait for the approval before merge to master
+
+- When it is merged, we need to create a new tag for the pre-release:
+```
+git checkout master
+git pull origin
+git tag v1.0.2-pre.1
+git push origin v1.0.2-pre.1
+```
+
+- Wait for the release job finish in github actions to build the binaries
+To check if this process was done correctly, in github, go to the code section of the repository > `releases` > `edit`
+Must show the built binaries.
+
+>Note:
+Please check the `this is a pre-release` option (DON'T FORGET this step, because otherwise, it will reflect this as a normal release in terraform registry
