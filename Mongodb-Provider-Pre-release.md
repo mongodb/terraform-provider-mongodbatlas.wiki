@@ -46,3 +46,5 @@ Must show the built binaries.
 
 >Note:
 Please check the `this is a pre-release` option (DON'T FORGET this step, because otherwise, it will reflect this as a normal release in terraform registry
+
+- Notify to Mongo about the release of the `pre-release`
