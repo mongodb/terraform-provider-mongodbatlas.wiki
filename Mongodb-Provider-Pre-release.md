@@ -1,5 +1,6 @@
 # Provider Pre-release
 
+## Pre-requisites
 - We need to install the [github changelog generator](https://github.com/github-changelog-generator/github-changelog-generator) (you may need to install previously Ruby in order to run the tool, you can check the [ruby installation](https://www.ruby-lang.org/en/documentation/installation/) page)
 
 >Note:
@@ -11,7 +12,7 @@ When install ruby, be sure that you set into your PATH the ruby bin path, just t
 export CHANGELOG_GITHUB_TOKEN="«your-40-digit-github-token»"
 ```
 
-
+## Steps
 - Create another branch to work with the prerelease as a normal jira ticket
 
 - In the root of the provider project, run the following command:
