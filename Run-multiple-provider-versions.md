@@ -75,3 +75,82 @@ In order to terraform use this file as configuration, we need to set the env var
 ```bash
 export TF_CLI_CONFIG_FILE=<PATH TO FILE>/config.tfrc
 ```
+
+## Run
+With all this steps, we only need to run `terraform init`:
+```bash
+Initializing the backend...
+
+Initializing provider plugins...
+- Finding mongodb/mongodbatlas versions matching ">= 1.0.1"...
+- Finding latest version of mongodb/mongodbatlas-old...
+- Installing mongodb/mongodbatlas v1.0.1...
+- Installed mongodb/mongodbatlas v1.0.1 (signed by a HashiCorp partner, key ID 2A32ED1F3AD25ABF)
+- Installing mongodb/mongodbatlas-old v0.7.0...
+- Installed mongodb/mongodbatlas-old v0.7.0 (unauthenticated)
+
+Partner and community providers are signed by their developers.
+If you'd like to know more about provider signing, you can read about it here:
+https://www.terraform.io/docs/cli/plugins/signing.html
+
+Terraform has created a lock file .terraform.lock.hcl to record the provider
+selections it made above. Include this file in your version control repository
+so that Terraform can guarantee to make the same selections by default when
+you run "terraform init" in the future.
+
+Terraform has been successfully initialized!
+
+You may now begin working with Terraform. Try running "terraform plan" to see
+any changes that are required for your infrastructure. All Terraform commands
+should now work.
+
+If you ever set or change modules or backend configuration for Terraform,
+rerun this command to reinitialize your working directory. If you forget, other
+commands will detect it and remind you to do so if necessary.
+```
+
+and if we use `terraform plan`, we are going to see that terraform plan to deploy resources from both provider versions:
+
+```bash
+Terraform used the selected providers to generate the following execution plan. Resource actions are indicated with the
+following symbols:
+  + create
+
+Terraform will perform the following actions:
+
+  # mongodbatlas_private_endpoint.test will be created
+  + resource "mongodbatlas_private_endpoint" "test" {
+      + endpoint_service_name = (known after apply)
+      + error_message         = (known after apply)
+      + id                    = (known after apply)
+      + interface_endpoints   = (known after apply)
+      + private_link_id       = (known after apply)
+      + project_id            = "612e501fab616866782e296e"
+      + provider_name         = "AWS"
+      + region                = "us-east-1"
+      + status                = (known after apply)
+    }
+
+  # mongodbatlas_privatelink_endpoint.test will be created
+  + resource "mongodbatlas_privatelink_endpoint" "test" {
+      + endpoint_service_name            = (known after apply)
+      + error_message                    = (known after apply)
+      + id                               = (known after apply)
+      + interface_endpoints              = (known after apply)
+      + private_endpoints                = (known after apply)
+      + private_link_id                  = (known after apply)
+      + private_link_service_name        = (known after apply)
+      + private_link_service_resource_id = (known after apply)
+      + project_id                       = "612e501fab616866782e296e"
+      + provider_name                    = "AWS"
+      + region                           = "us-east-1"
+      + status                           = (known after apply)
+    }
+
+Plan: 2 to add, 0 to change, 0 to destroy.
+
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+
+Note: You didn't use the -out option to save this plan, so Terraform can't guarantee to take exactly these actions if you
+run "terraform apply" now.
+```
