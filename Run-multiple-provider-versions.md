@@ -1,4 +1,4 @@
-In order to run multiple versions of the same provider (in this case, `mongodbatlas`) we will need to download the provider(s) for local use.
+In order to run multiple versions of the same provider (in this case, `mongodbatlas`) we will need to download the provider(s) for local use, you can use [terraform provider mirror](https://www.terraform.io/docs/cli/commands/providers/mirror.html) for this purpose.
 For this example, we want to migrate to the new `mongodbatlas v1.0.1` provider gradually from `mongodbatlas v0.7.0`
 
 We need to create a folder where to put our providers, for example purposes we create a folder struct like this
