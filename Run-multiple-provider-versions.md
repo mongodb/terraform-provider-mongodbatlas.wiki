@@ -10,7 +10,7 @@ project
 └───providers    <- here we are going to add the local provider
 │   └──registry.terraform.io
 │      └──mongodb
-|         └──mongodbatlas-old.  <- we added the sufix `old` to indicate that this contains the previous version
+|         └──mongodbatlas-old  <- we added the sufix `old` to indicate that this contains the previous version
 |            └──0.7.0
 |               └──darwin_amd64
 |                  └──terraform-provider-mongodbatlas-old_v0.7.0  <- we added the sufix `old` to indicate that this contains the previous version
