@@ -44,21 +44,21 @@ variable "project_id" {
 }
 
 resource "mongodbatlas_private_endpoint" "test" {
-  provider = mongodbatlas-old
   project_id    = var.project_id
   provider_name = "AWS"
   region        = "us-east-1"
 }
 
 resource "mongodbatlas_privatelink_endpoint" "test" {
+  provider = mongodbatlas-new
   project_id    = var.project_id
   provider_name = "AWS"
-  region        = "us-east-1"
+  region        = "us-west-1"
 }
 ```
 
 ### config.tfrc
-In this file we are going to specify where is located our folder with the downloaded providers, in the example, we downloaded the provider inside `providers` folder
+In this file we are going to specify where is located our folder with the downloaded providers, in the example, we downloaded the latest provider inside `providers` folder
 
 ```hcl
 provider_installation {
@@ -82,12 +82,12 @@ With all this steps, we only need to run `terraform init`:
 Initializing the backend...
 
 Initializing provider plugins...
-- Finding mongodb/mongodbatlas versions matching ">= 1.0.1"...
-- Finding latest version of mongodb/mongodbatlas-old...
-- Installing mongodb/mongodbatlas v1.0.1...
-- Installed mongodb/mongodbatlas v1.0.1 (signed by a HashiCorp partner, key ID 2A32ED1F3AD25ABF)
-- Installing mongodb/mongodbatlas-old v0.7.0...
-- Installed mongodb/mongodbatlas-old v0.7.0 (unauthenticated)
+- Finding mongodb/mongodbatlas versions matching "0.7.0"...
+- Finding latest version of mongodb/mongodbatlas-new...
+- Installing mongodb/mongodbatlas v0.7.0...
+- Installed mongodb/mongodbatlas v0.7.0 (signed by a HashiCorp partner, key ID 2A32ED1F3AD25ABF)
+- Installing mongodb/mongodbatlas-new v1.0.1...
+- Installed mongodb/mongodbatlas-new v1.0.1 (unauthenticated)
 
 Partner and community providers are signed by their developers.
 If you'd like to know more about provider signing, you can read about it here:
@@ -143,7 +143,7 @@ Terraform will perform the following actions:
       + private_link_service_resource_id = (known after apply)
       + project_id                       = "612e501fab616866782e296e"
       + provider_name                    = "AWS"
-      + region                           = "us-east-1"
+      + region                           = "us-west-1"
       + status                           = (known after apply)
     }
 
