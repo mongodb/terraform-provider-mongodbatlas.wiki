@@ -25,7 +25,7 @@ github_changelog_generator -u mongodb -p terraform-provider-mongodbatlas
 ## [Unreleased](https://github.com/mongodb/terraform-provider-mongodbatlas/tree/HEAD) <---REMOVE
 ```
 ```
-## [v1.0.2-pre.2](https://github.com/mongodb/terraform-provider-mongodbatlas/tree/v1.0.2-pre.2) (2021-10-04)
+## [v1.0.2-pre.1](https://github.com/mongodb/terraform-provider-mongodbatlas/tree/v1.0.2-pre.1) (2021-10-04)
 
 [Full Changelog](https://github.com/mongodb/terraform-provider-mongodbatlas/compare/v1.0.1...v1.0.2-pre.1)
 ```
