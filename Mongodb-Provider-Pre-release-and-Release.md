@@ -40,7 +40,7 @@ git tag v1.0.2-pre.1
 git push origin v1.0.2-pre.1
 ```
 
-- Wait for the release job finish in github actions to build the binaries
+- Wait for the release job finish in github actions to build the binaries.
 To check if this process was done correctly, in github, go to the code section of the repository > `releases` > `edit`
 Must show the built binaries.
 
@@ -49,8 +49,7 @@ Please check the `this is a pre-release` option (DON'T FORGET this step, because
 
 - Notify to Mongo about the release of the `pre-release`
 
->Note:
-Please check if is necessary to update the mongo go client version in `go.mod` file in case that exists changes needed in the go-client for correct provider run (sometimes this changes wasn't released yet), in this case, notify to the Mongodb team about what are the plans to make the go-client new release
+
 
 # Provider Release
 - For provider release is almost the same steps than the pre-release process above noted.
