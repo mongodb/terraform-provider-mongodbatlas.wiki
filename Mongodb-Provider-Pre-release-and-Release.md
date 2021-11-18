@@ -15,6 +15,8 @@ export CHANGELOG_GITHUB_TOKEN="«your-40-digit-github-token»"
 ## Steps
 - Create another branch to work with the prerelease as a normal jira ticket
 
+- Checkout the new branch
+
 - In the root of the provider project, run the following command:
 ```
 github_changelog_generator -u mongodb -p terraform-provider-mongodbatlas
@@ -57,6 +59,8 @@ Please check the `this is a pre-release` option (DON'T FORGET this step, because
 
 ## Steps
 - Create another branch to work with the release as a normal jira ticket
+
+- Checkout the new branch
 
 - In the root of the provider project, run the following command:
 ```
