@@ -56,7 +56,7 @@ Please check the `this is a pre-release` option (DON'T FORGET this step, because
 
 
 ## Steps
-- Create another branch to work with the prerelease as a normal jira ticket
+- Create another branch to work with the release as a normal jira ticket
 
 - In the root of the provider project, run the following command:
 ```
