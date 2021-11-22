@@ -62,6 +62,8 @@ Please check the `this is a pre-release` option (DON'T FORGET this step, because
 
 - Checkout the new branch
 
+- Check the documentation (datasources, resources and guides) for any incorrect change, in the `guides`, be sure that the new guide created contains a valid title based on the [official terraform documentation for providers](https://www.terraform.io/docs/registry/providers/docs.html)
+
 - In the root of the provider project, run the following command:
 ```
 github_changelog_generator -u mongodb -p terraform-provider-mongodbatlas
