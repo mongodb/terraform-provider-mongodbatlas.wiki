@@ -1,1 +1,6 @@
-.
+Currently, we are using github flow branch strategy (see [github flow strategy](https://www.gitkraken.com/learn/git/best-practices/git-branch-strategy#:~:text=The%20GitHub%20flow%20branching%20strategy,contains%20your%20production%2Dready%20code.) ), where all the features are merged into master branch.
+According to some articles, this flow is perfect when we need to continous delivery web apps (or other projects where is not necessary to have multiple version living at the same time)
+But one of the concerns is, if you merged some untested code into master this code can lead to some issues or errors to the end users
+
+A good way to avoid this is to base our branch strategy from GitFlow branch strategy (see [Giflow branch strategy](https://nvie.com/posts/a-successful-git-branching-model/))
+In this strategy, exists 2 long-living branches (master and develop), where all the feature branches (or ticket branches in our case) came from develop (we will not merge nothing into master except develop branch)
