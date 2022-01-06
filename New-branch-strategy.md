@@ -6,4 +6,4 @@ A good way to avoid this is to base our branch strategy from GitFlow branch stra
 In this strategy, exists 2 long-living branches (master and develop), where all the feature branches (or ticket branches in our case) came from develop (we will not merge nothing into master except develop branch)
 This will help us to avoid merge issues into production code (master branch)
 
-With this strategy, we can use some tools like `git-flow` (installation link [here}(https://github.com/nvie/gitflow/wiki/Installation)), this tool help us to make the `release` [a bit easier](https://jeffkreeftmeijer.com/git-flow/) (you can compare the commands of `git-flow` against normal `git` sentences [here](https://gist.github.com/JamesMGreene/cdd0ac49f90c987e45ac))
+With this strategy, we can use some tools like `git-flow` (installation link [here](https://github.com/nvie/gitflow/wiki/Installation)), this tool help us to make the `release` [a bit easier](https://jeffkreeftmeijer.com/git-flow/) (you can compare the commands of `git-flow` against normal `git` sentences [here](https://gist.github.com/JamesMGreene/cdd0ac49f90c987e45ac))
