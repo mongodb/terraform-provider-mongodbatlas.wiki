@@ -8,7 +8,7 @@ This will help us to avoid merge issues into production code (master branch)
 
 With this strategy, we can use some tools like [git-flow](https://github.com/nvie/gitflow) (installation link [here](https://github.com/nvie/gitflow/wiki/Installation)), this tool help us to make the `release` [a bit easier](https://jeffkreeftmeijer.com/git-flow/) (you can compare the commands of `git-flow` against normal `git` sentences [here](https://gist.github.com/JamesMGreene/cdd0ac49f90c987e45ac))
 
-> **Note**: We propose to use the git-flow just to use the `release` function, the `feature` branches will remain as is today
+> **Note**: We propose to use the git-flow only to use the `release` function, the `feature` branches will not be used due to the actual process for jira tickets and the pull request process.
 
 ## Testing
 Another important proposed change is to run the acceptance tests for `develop` branch during the night (right now, the testing suite last over 5 hours to finish). We can use an [scheduled event](https://docs.github.com/es/actions/learn-github-actions/events-that-trigger-workflows) in the workflow definition of the project to run this tests. Also we can add an slack integration to notify when the tests finished into slack channel with a automated message using the same github action (see [github slack action](https://github.com/rtCamp/action-slack-notify))
